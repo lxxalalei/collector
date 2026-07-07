@@ -1,0 +1,4 @@
+interface:
+  display_name: "学习意图澄清"
+  short_description: "通过逐轮对话澄清真正的学习内容与目标，并在意图明确后交接"
+  default_prompt: "使用 $clarify-learning-intent 帮我逐步澄清真正的学习意图。"
