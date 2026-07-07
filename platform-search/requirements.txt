@@ -1,0 +1,24 @@
+# platform-search 运行依赖。
+# 推荐通过 scripts/install_dependencies.py 按 profile 安装。
+# Node 依赖和 Playwright 浏览器默认写入共享 runtime，而不是 skill 目录。
+
+# 通用 HTTP / 解析 / 配置
+httpx
+requests
+python-dotenv
+lxml
+beautifulsoup4
+PyYAML
+
+# 抖音签名与浏览器会话
+f2
+gmssl
+playwright
+playwright-stealth
+
+# B 站 API 辅助工具
+bilibili-api-python
+
+# SmartEdu / 归档相关视频解密兼容依赖
+pycryptodome
+cryptography
