@@ -66,7 +66,7 @@
 | `kepu` | `kepuchina.cn`、`cdstm.cn` | `cibst.cn` |
 | `cctv` | `cctv.com`、`yangshipin.cn` | `cntv.cn` |
 | `textbook` | `pep.com.cn` | `eduyun.cn` |
-| `poetry` | `gushiwen.cn` | `sou-yun.cn` |
+| `poetry` | `guwendao.net`、`gushiwen.cn` | `sou-yun.cn` |
 | `museum` | `chnmuseum.cn`、`dpm.org.cn` | `shanghaimuseum.net`、`namoc.org` |
 | `library` | `nlc.cn`、`kids.nlc.cn` | `mylib.nlc.cn` |
 

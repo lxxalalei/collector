@@ -219,8 +219,11 @@ class CLISearchAdapter(SearchAdapter):
         # Keep only stable identifiers needed to reopen or archive the resource.
         allowed = {
             "bid", "bvid", "catalog", "category_id", "core", "detail_page",
-            "engine", "github_full_name", "github_id", "mid", "pid", "query",
-            "rank", "search_method", "smartedu_catalog", "sub_catalog", "video_id",
+            "doc_id", "download_count", "engine", "file_type", "github_full_name", "github_id",
+            "ar_id", "author_id", "business_type", "classify", "dynasty", "keywords",
+            "mid", "page_num", "pid", "poem_id", "quality_score", "query", "rank",
+            "search_method", "sell_type", "smartedu_catalog", "source_id",
+            "sub_catalog", "video_id", "baiduwenku_scene", "site",
         }
         return {
             key: value

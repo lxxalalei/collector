@@ -16,10 +16,10 @@
 
 | 来源包 | primary | secondary | 适合 | 避免 |
 |---|---|---|---|---|
-| `site_pack=kepu` | `kepuchina.cn`、`cdstm.cn` | `cibst.cn` | 科学现象、自然常识、STEM、科普图文、展览活动和青少年科普内容 | 系统课程、题库、长视频课程 |
+| `site_pack=kepu` | `kepuchina.cn`、`cdstm.cn` | `cibst.cn` | 科学现象、自然常识、STEM、科普图文、展览活动和青少年科普内容；已有原生 `kepu` 平台时优先使用原生搜索 | 系统课程、题库、长视频课程 |
 | `site_pack=cctv` | `cctv.com`、`yangshipin.cn` | `cntv.cn` | 纪录片、科教节目、少儿节目、传统文化和公共媒体视频线索 | 普通图文讲义、同步练习 |
 | `site_pack=textbook` | `pep.com.cn` | `eduyun.cn` | 用户明确要教材、课本、电子教材、电子课本、课本 PDF、某版本课本，或明确指定出版社官网、电子教材入口、课本页面等来源 | 目标不是教材/课本的其它学习资源 |
-| `site_pack=poetry` | `gushiwen.cn` | `sou-yun.cn` | 古诗文原文、作者、注释、赏析和诗词检索 | 泛作文素材、无出处改写 |
+| `site_pack=poetry` | `guwendao.net`、`gushiwen.cn` | `sou-yun.cn` | 古诗文原文、作者、注释、赏析和诗词检索 | 泛作文素材、无出处改写 |
 | `site_pack=museum` | `chnmuseum.cn`、`dpm.org.cn` | `shanghaimuseum.net`、`namoc.org` | 文博、艺术、历史、传统文化、展览和藏品内容 | 与藏品、展览、机构无关的泛文化话题 |
 | `site_pack=library` | `nlc.cn`、`kids.nlc.cn` | `mylib.nlc.cn` | 公共阅读、少儿阅读、数字图书馆和阅读活动线索 | 需要音视频体验或课程讲解的需求 |
 
@@ -34,7 +34,7 @@
 
 ### 平台公开页面与用户内容
 
-在确有独特资源价值时，可通过网页索引发现 `wenku.baidu.com` 等尚无独立适配器的平台页面。它们适合补充具体文件或补充材料线索，不应取代原始来源，也不能预设免费、完整或准确。
+在确有独特资源价值时，可通过网页索引发现平台公开页面。对于已有独立适配器的平台，优先使用对应平台搜索；对于尚无适配器的平台，可由 generic 搜索公开页面。此类结果适合补充具体文件或补充材料线索，不应取代原始来源，也不能预设免费、完整或准确。
 
 ## 使用规则
 
